@@ -1,12 +1,9 @@
 ---
 title: "Fast reaction to INC Ransom's Pharma5.ma Hit"
 date: 2026-10-11
-images: ["/images/light-torch/INC-server.png"]
 tags: ["Morocco", "Ransomware", "INC Ransom", "Pharma5.ma", "FortiBleed"]
 summary: "INC Ransom listed Pharma5, a look at the bulletin, the group's TTPs, and the FortiBleed/Lynx connection."
 ---
-
-{{< figure src="/images/light-torch/INC-server.png" alt="Art by 0xdeadbeef.ma" >}}
 
 The same day Pharma5 (pharma5.ma) was publicly listed as a victim by INC Ransom (aka INC, INCransom) on September 25, [a bulletin](https://www.dgssi.gov.ma/fr/bulletins/groupe-cybercriminel-inc-ransom/) was already out on the group (coincidence?).
 
