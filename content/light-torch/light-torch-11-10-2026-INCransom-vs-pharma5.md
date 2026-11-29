@@ -3,6 +3,7 @@ title: "Fast reaction to INC Ransom's Pharma5.ma Hit"
 date: 2026-10-11
 tags: ["Morocco", "Ransomware", "INC Ransom", "Pharma5.ma", "FortiBleed"]
 summary: "DGSSI/maCERT moved quickly after INC Ransom listed Pharma5, a look at the bulletin, the group's TTPs, and the FortiBleed/Lynx connection."
+images: ["/images/light-torch/INC-server.png"]
 ---
 
 Cool to see DGSSI/maCERT react this fast, the same day Pharma5 (pharma5.ma) was publicly listed as a victim by INC Ransom (aka INC, INCransom) on September 25, they already had [a bulletin](https://www.dgssi.gov.ma/fr/bulletins/groupe-cybercriminel-inc-ransom/) out on the group (coincidence?).
