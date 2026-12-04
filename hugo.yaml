@@ -7,6 +7,7 @@ defaultTheme: light
 enableRobotsTXT: true
 enableGitInfo: true
 
+
 pagination:
   pagerSize: 3
 
@@ -24,7 +25,7 @@ params:
   ShowReadingTime: true
   homeInfoParams:
     Title: '<span class="sparkle-wrap" style="margin-right:8px;"><img src="/images/0xdeadbeef-0xPizza.webp" width="55" style="vertical-align:middle; display:inline;"><span class="sparkle-bit">0</span><span class="sparkle-bit">1</span><span class="sparkle-bit">1</span><span class="sparkle-bit">0</span><span class="sparkle-bit">1</span><span class="sparkle-bit">0</span></span> 0xdeadbeef.ma'
-    Content: "Security and threat research, with a focus on Morocco and the wider MENA region. Posts cover vulnerability research, offensive and defensive tradecraft, incident analysis, and CTFs."
+    Content: "Security and threat research with a focus on Morocco and the wider MENA region. Posts cover vulnerability research, defensive and offensive  tradecraft, incidents analysis, and ofc CTFs."
   socialIcons:
     - name: email
       url: 'mailto:adnane@0xdeadbeef.ma'

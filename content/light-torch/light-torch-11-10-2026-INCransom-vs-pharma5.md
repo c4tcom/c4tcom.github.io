@@ -5,7 +5,11 @@ tags: ["Morocco", "Ransomware", "INC Ransom", "Pharma5.ma", "FortiBleed"]
 summary: "INC Ransom listed Pharma5, a look at the bulletin, the group's TTPs, and the FortiBleed/Lynx connection."
 ---
 
+{{< figure src="/images/light-torch/inc-ransom.webp" alt="Pharma5 FortiGate seen on Shodan" caption="Fortinet under pharma5, now taken offline." >}}
+
 The same day Pharma5 (pharma5.ma) was publicly listed as a victim by INC Ransom (aka INC, INCransom) on September 25, [a bulletin](https://www.dgssi.gov.ma/fr/bulletins/groupe-cybercriminel-inc-ransom/) was already out on the group (coincidence?).
+
+
 
 My first thought was FortiBleed. If you remember that story, I went through that directory and a huge number of Moroccan companies were affected, and while the full picture was never entirely clear, it was attributed to a financially motivated threat actor & according to the folks over at SOCRadar, one operator was observed logged into both the INC Ransom and Lynx negotiation panels at once, which suggests the two groups' operations overlap and ties FortiBleed to actual ransomware activity.
 
