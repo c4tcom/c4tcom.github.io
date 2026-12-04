@@ -20,7 +20,7 @@ url: "/faq"
   </div>
   <div class="whoami-box__body">
     <p class="whoami-box__prompt">$ whoami<span class="whoami-box__cursor">&nbsp;</span></p>
-    <p>Blue team operator by contract red by curiosity, my mornings go into investigating, responsding to incidents and gathering intel on TA's so other people networks stays boring my nights goes into the stuff nobody's paying me to look at.</p>
+    <p>Blue team operator by contract red by curiosity, my mornings go into investigating, responsding to incidents and gathering intel on TA's so other people networks stays boring, my nights goes into the stuff nobody's paying me to look at.</p>
     <p>Founding member of <a href="https://blog.wyvern.ma">Wyvern Labs</a> a MENA-focused research collective that doesn't take funding or interns, mostly exists because nobody else was going to look at what we look at.</p> 
     <p>Proudly made in Morocco, for better or worse. Deus, Patria, Rex.</p>
   </div>

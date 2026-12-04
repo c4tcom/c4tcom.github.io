@@ -5,7 +5,7 @@ tags: ["Morocco", "Ransomware", "INC Ransom", "Pharma5.ma", "FortiBleed"]
 summary: "INC Ransom listed Pharma5, a look at the bulletin, the group's TTPs, and the FortiBleed/Lynx connection."
 ---
 
-{{< figure src="/images/light-torch/inc-ransom.webp" alt="Pharma5 FortiGate seen on Shodan" caption="Fortinet under pharma5, now taken offline." >}}
+{{< figure src="/images/light-torch/inc-ransom.webp" alt="0xdeadbeef.ma Art" >}}
 
 The same day Pharma5 (pharma5.ma) was publicly listed as a victim by INC Ransom (aka INC, INCransom) on September 25, [a bulletin](https://www.dgssi.gov.ma/fr/bulletins/groupe-cybercriminel-inc-ransom/) was already out on the group (coincidence?).
 
